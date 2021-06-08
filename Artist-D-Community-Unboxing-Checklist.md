@@ -17,6 +17,9 @@
 * if you're inexperienced, work on single color prints with one extruder before adding idex
 * 
 
+## Calibrate Idex
+* https://m.youtube.com/watch?v=_a4ZXaFpVpE&feature=youtu.be
+
 # community 
 Join us on discord! 
 
